@@ -1,6 +1,40 @@
 [
   {
-    "_id": "cybersecurity-nestle-probes-alleged-data-breach-after-hackers-de-0",
+    "_id": "cybersecurity-legal-vacuum-leaves-korea-exposed-as-ai-hacking-bu-0",
+    "title": "Legal Vacuum Leaves Korea Exposed as AI Hacking Budgets Get Cut",
+    "slug": "legal-vacuum-leaves-korea-exposed-as-ai-hacking-bu",
+    "content": "ONLY AVAILABLE IN PAID PLANS",
+    "excerpt": "Korea's cybersecurity control tower bill remains stalled while core information protection R&D budgets are cut for 2027, experts warn.",
+    "author": "Sedaily",
+    "category": {
+      "name": "Cybersecurity",
+      "slug": "cybersecurity",
+      "icon": "🔒",
+      "color": "#475569"
+    },
+    "imageUrl": "/news-images/cybersecurity-legal-vacuum-leaves-korea-exposed-as-ai-hacking-bu-0.jpg",
+    "publishedDate": "2026-12-08 09:18:49",
+    "sourceUrl": "https://en.sedaily.com/politics/2026/12/08/legal-vacuum-leaves-korea-exposed-as-ai-hacking-budgets-get"
+  },
+  {
+    "_id": "cybersecurity-doordash-data-leak-exposes-274-million-emails-name-1",
+    "title": "DoorDash Data Leak Exposes 274 Million Emails, Names and Addresses",
+    "slug": "doordash-data-leak-exposes-274-million-emails-name",
+    "content": "ONLY AVAILABLE IN PAID PLANS",
+    "excerpt": "DoorDash Data Breach: The DoorDash hack and customer data leak raise concerns over growing cybersecurity threats and the rising risk of AI cyberattacks.",
+    "author": "Analyticsinsight",
+    "category": {
+      "name": "Cybersecurity",
+      "slug": "cybersecurity",
+      "icon": "🔒",
+      "color": "#475569"
+    },
+    "imageUrl": "/news-images/cybersecurity-doordash-data-leak-exposes-274-million-emails-name-1.jpg",
+    "publishedDate": "2026-12-08 09:15:00",
+    "sourceUrl": "https://www.analyticsinsight.net/news/doordash-data-leak-exposes-274-million-emails-names-and-addresses"
+  },
+  {
+    "_id": "cybersecurity-nestle-probes-alleged-data-breach-after-hackers-de-2",
     "title": "Nestle probes alleged data breach after hackers demand $80 million ransom",
     "slug": "nestle-probes-alleged-data-breach-after-hackers-de",
     "content": "ONLY AVAILABLE IN PAID PLANS",
@@ -12,43 +46,9 @@
       "icon": "🔒",
       "color": "#475569"
     },
-    "imageUrl": "/news-images/cybersecurity-nestle-probes-alleged-data-breach-after-hackers-de-0.jpg",
+    "imageUrl": "/news-images/cybersecurity-nestle-probes-alleged-data-breach-after-hackers-de-2.jpg",
     "publishedDate": "2026-12-08 08:34:23",
     "sourceUrl": "https://www.ibtimes.co.in/nestle-probes-alleged-data-breach-after-hackers-demand-80-million-ransom-908980"
-  },
-  {
-    "_id": "cybersecurity-nestle-probes-alleged-data-breach-after-80-million-1",
-    "title": "Nestle probes alleged data breach after 80 million ransom demand",
-    "slug": "nestle-probes-alleged-data-breach-after-80-million",
-    "content": "Food and beverage conglomerate Nestlé is currently scrambling to verify the authenticity of a severe cyber security incident after an unidentified hacking collective claimed to have breached its secure networks. The perpetrators behind the alleged assault have demanded a staggering $80 million in exchange for not leaking sensitive corporate information, proprietary research, and internal employee files. Company officials have acknowledged the digital threat and stated that specialized forensic teams are working around the clock to determine the scope and validity of the breach. This developing situation places one of the world's largest consumer brands directly in the crosshairs of modern cybercrime syndicates that increasingly target critical infrastructure and multinational corporations.\n\nThe threat group responsible for the alleged intrusion reportedly contacted Nestlé representatives with samples of the stolen data to prove their unauthorized access to corporate servers. According to initial reports circulating within the intelligence community, the compromised material may include internal communications, supply chain logistics, and confidential consumer data. While Nestlé has not yet confirmed the exact volume or classification of the information allegedly stolen, the sheer magnitude of the ransom demand suggests that the threat actors believe they possess high-value intellectual property. Such extortion tactics have become the operational baseline for sophisticated ransomware syndicates that prioritize corporate reputational damage alongside direct financial extortion.\n\nThis alarming incident arrives at a time when global enterprises are facing an unprecedented surge in targeted cyberattacks designed to cripple operations and extract massive payouts. In recent years, threat actors have evolved from deploying simple ransomware scripts to executing complex, multi-layered data exfiltration campaigns that leverage the threat of public regulatory fines and brand erosion. Corporations operating in the consumer goods sector are particularly attractive targets due to their sprawling digital ecosystems, which often encompass numerous third-party vendors and legacy IT systems. Nestlé, with its vast global footprint spanning hundreds of countries, maintains a complex digital architecture that presents numerous potential entry points for persistent cyber adversaries.\n\nCybersecurity analysts and incident response professionals note that high-profile extortion demands of this scale typically trigger a coordinated response involving international law enforcement agencies and specialized legal counsel. Industry experts strongly advise against yielding to ransom demands, arguing that paying cybercriminals only incentivizes future attacks and does not guarantee the permanent deletion of stolen assets. Instead, organizations are urged to focus on robust data redundancy, zero-trust network architectures, and proactive threat-hunting protocols to mitigate potential damage before an infiltration escalates. As the investigation unfolds, regulatory bodies across various jurisdictions may also initiate inquiries to determine whether consumer and employee data was adequately protected under prevailing privacy laws.\n\nThe unfolding situation at Nestlé serves as a stark reminder of the persistent and evolving threat landscape that global corporations must navigate in the digital age. Boardrooms are increasingly recognizing that cybersecurity is not merely an IT concern, but a fundamental business risk that directly impacts brand equity and operational continuity. Moving forward, the company will likely need to overhaul its digital defense mechanisms and dramatically accelerate investments in cutting-edge threat detection technologies. Stakeholders, investors, and consumers alike will be watching closely to see how Nestlé manages this crisis and what measures it implements to prevent future breaches.\n\nUltimately, the alleged cyberattack against Nestlé underscores the urgent need for heightened international cooperation between the private sector and government cybersecurity agencies to combat digital extortion. As hacking syndicates become more brazen and financially motivated, organizations of all sizes must adopt a posture of continuous resilience rather than relying solely on perimeter defenses. The outcome of Nestlé's internal investigation and its ultimate handling of the $80 million ransom demand will undoubtedly set a significant precedent for how multinational corporations respond to mega-scale cyber threats in the years to come.",
-    "excerpt": "Consumer goods giant Nestlé has launched a comprehensive internal investigation following claims that the multinational corporation fell victim to a sophisticated cyberattack. Threat actors have allegedly stolen a massive trove of proprietary data an...",
-    "author": "Dailyworld In",
-    "category": {
-      "name": "Cybersecurity",
-      "slug": "cybersecurity",
-      "icon": "🔒",
-      "color": "#475569"
-    },
-    "imageUrl": "/news-images/cybersecurity-nestle-probes-alleged-data-breach-after-80-million-1.jpg",
-    "publishedDate": "2026-12-08 06:50:00",
-    "sourceUrl": "https://dailyworld.in/business/nestle-probes-alleged-data-breach-after-80-million-ransom-demand-708754.html"
-  },
-  {
-    "_id": "cybersecurity-nestle-probes-alleged-data-breach-after-usd-80-mil-2",
-    "title": "Nestle probes alleged data breach after USD 80 million ransom demand",
-    "slug": "nestle-probes-alleged-data-breach-after-usd-80-mil",
-    "content": "Nestlé, the world's largest food and beverage company, has confirmed it is actively probing claims that a malicious threat group has successfully compromised its internal networks and sensitive databases. According to initial reports circulating within cybersecurity circles, the perpetrators have threatened to leak proprietary corporate data unless their hefty eight-figure demand is met within a strict deadline. The alarming situation underscores the aggressive tactics currently deployed by cybercrime syndicates targeting high-profile multinational enterprises with massive financial resources. Company representatives have stepped up monitoring protocols and are collaborating closely with digital forensics specialists to determine the exact nature and scope of the alleged security lapse.\n\nThis high-profile incident arrives at a time when major corporations across virtually every industry vertical are facing an unprecedented surge in sophisticated cyberattacks and ransomware campaigns. Over the past few years, threat actors have evolved from simple malware deployments to complex multi-layered extortion schemes that involve both data encryption and the exfiltration of confidential intellectual property. Companies managing vast global supply chains, extensive consumer data, and proprietary manufacturing formulas are frequently placed in the crosshairs of these financially motivated hacker groups. The sheer scale of Nestlé’s global operations makes it an exceptionally lucrative target for criminals seeking maximum leverage through digital coercion and extortion.\n\nIn response to the unfolding situation, Nestlé’s internal IT security teams have mobilized swiftly to audit access logs, secure critical infrastructure, and verify the authenticity of the leaked data samples provided by the extortionists. While the company has not yet verified the legitimacy of the stolen files, corporate communication channels emphasize that safeguarding consumer and employee information remains a top operational priority. Investigations of this magnitude typically require extensive forensic analysis to trace the origin of the network intrusion and to close any potential vulnerabilities that may have been exploited. Industry watchers note that the company's handling of this digital crisis will likely set a benchmark for how consumer goods behemoths manage high-stakes ransomware threats in the future.\n\nLeading cybersecurity analysts and incident response experts have weighed in on the unfolding crisis, noting that paying ransoms to malicious actors only emboldens cybercriminal organizations to target other major enterprises. Experts strongly advise organizations against yielding to financial demands, as payouts rarely guarantee the complete destruction or non-disclosure of stolen corporate assets. Instead, security professionals advocate for proactive defense mechanisms, comprehensive employee training, and resilient backup strategies that ensure business continuity without capitulating to extortionists. The Nestlé incident serves as a stark reminder that even the most well-funded corporations are not entirely immune to the ingenuity and persistence of modern cyber threat actors.\n\nAs the investigation progresses, regulatory bodies and data protection authorities are expected to monitor the situation closely to ensure compliance with stringent international privacy laws. If the alleged breach is proven to be authentic, Nestlé could face mandatory reporting requirements, potential regulatory fines, and heightened scrutiny from shareholders regarding its cybersecurity readiness. For now, the global enterprise continues to navigate the delicate balance between transparent communication and rigorous internal remediation efforts. The ultimate outcome of this investigation will undoubtedly reinforce the critical importance of robust digital defense strategies in an increasingly interconnected and perilous corporate landscape.",
-    "excerpt": "Global consumer goods giant Nestlé is currently investigating a potential cybersecurity incident after malicious actors claimed to have breached its systems and demanded an astronomical ransom of USD 80 million. The alleged data breach has sent shock...",
-    "author": "Siasat",
-    "category": {
-      "name": "Cybersecurity",
-      "slug": "cybersecurity",
-      "icon": "🔒",
-      "color": "#475569"
-    },
-    "imageUrl": "/news-images/cybersecurity-nestle-probes-alleged-data-breach-after-usd-80-mil-2.jpg",
-    "publishedDate": "2026-12-08 06:37:42",
-    "sourceUrl": "https://www.siasat.com/nestle-probes-alleged-data-breach-after-usd-80-million-ransom-demand-3596103/"
   },
   {
     "_id": "national-rea-group-asxrea-asx-20-property-portal-opens-a-ne-0",
