@@ -1,5 +1,56 @@
 [
   {
+    "_id": "international-2026-star-south-american-championship-overall-0",
+    "title": "2026 Star South American Championship overall",
+    "slug": "2026-star-south-american-championship-overall",
+    "content": "ONLY AVAILABLE IN PAID PLANS",
+    "excerpt": "Leandro and Lucas Altolaguirre are the 2026 Star South American Champions! The Argentine brothers claimed the title with a decisive victory in the fifth and final race of the championship, hosted by Y",
+    "author": "Sail-World",
+    "category": {
+      "name": "International",
+      "slug": "international",
+      "icon": "🌍",
+      "color": "#7c3aed"
+    },
+    "imageUrl": "/news-images/international-2026-star-south-american-championship-overall-0.jpg",
+    "publishedDate": "2026-12-07 23:07:00",
+    "sourceUrl": "https://www.sail-world.com/news/302107/"
+  },
+  {
+    "_id": "international-huge-wall-st-change-puts-aus-on-notice-1",
+    "title": "Huge Wall St change puts Aus on notice",
+    "slug": "huge-wall-st-change-puts-aus-on-notice",
+    "content": "The financial landscape experienced a seismic shift this week as major Wall Street institutions expanded their operating windows to a staggering 23 hours a day, nearly eradicating the traditional closing bell. Driven by relentless retail demand and the explosive growth of algorithmic trading, US market operators are catering to an increasingly globalized investor base that refuses to be bound by conventional time zones. This bold maneuver effectively bridges the gap between traditional exchange hours and the 24/7 nature of cryptocurrency markets, setting a formidable new benchmark for international liquidity and accessibility. Consequently, exchanges across Europe and Asia are suddenly finding themselves under the microscope, forced to evaluate whether their own legacy infrastructure can withstand the demands of perpetual commerce.\n\nFor Australia, this American revolution acts as a stark wake-up call, highlighting the potential vulnerability of operating within rigid, geographically restricted timeframes. The Australian Securities Exchange (ASX) has long operated on a fixed schedule, closing its doors in the late afternoon while global markets continue to churn. Critics of the status quo argue that maintaining these old-fashioned boundaries could cause Australia to lose vital capital inflows to more agile, round-the-clock foreign competitors. Furthermore, local retail investors who have grown accustomed to managing their portfolios at all hours of the night may increasingly migrate their funds toward US-listed equities that offer superior flexibility and liquidity.\n\nThe logistical hurdles of extending trading hours in Australia are significant, involving complex negotiations between market operators, clearing houses, and institutional brokers. Workforce burnout, technological upgrades, and cybersecurity maintenance windows are among the primary concerns voiced by industry veterans who remember past attempts to extend trading sessions. Unlike software companies that can easily deploy updates in the background, financial clearing and settlement systems require mandatory periods of downtime to reconcile transactions securely. Regulatory bodies such as the Australian Securities and Investments Commission (ASIC) will undoubtedly demand rigorous safeguards before allowing any significant expansion of domestic market hours.\n\nMarket analysts and financial economists are sharply divided over whether Australia should blindly follow Wall Street's aggressive trajectory or carve out its own distinct path. Proponents of extended hours argue that modernization is essential for maintaining the global relevance of the Australian dollar and ensuring local companies can attract international investment around the clock. Conversely, detractors warn that extended trading could exacerbate market volatility, reduce liquidity during traditionally quiet overnight periods, and disproportionately favor institutional high-frequency traders over everyday mum-and-dad investors. This ongoing debate touches upon the very identity of the Australian market, weighing the benefits of global competitiveness against the stability of measured, regulated trading environments.\n\nAs the dust begins to settle on Wall Street’s historic transition, all eyes in the Asia-Pacific region are firmly fixed on how domestic regulators and exchange executives will respond to the mounting pressure. While an immediate transition to 23-hour trading in Sydney seems unlikely given the technical and operational roadblocks, the conversation has irreversibly changed. Australian financial leaders can no longer rely on geographical isolation to protect their market share in an era defined by instantaneous digital connectivity. Ultimately, the decisions made in boardrooms across Sydney and Melbourne over the coming months will determine whether Australia remains a powerhouse of modern finance or becomes a regional backwater in a 24-hour global economy.",
+    "excerpt": "Wall Street has officially ushered in a new era of finance by launching nearly round-the-clock trading, sending immediate shockwaves through global markets. This aggressive shift by American exchanges is now placing intense competitive pressure on th...",
+    "author": "News",
+    "category": {
+      "name": "International",
+      "slug": "international",
+      "icon": "🌍",
+      "color": "#7c3aed"
+    },
+    "imageUrl": "/news-images/international-huge-wall-st-change-puts-aus-on-notice-1.jpg",
+    "publishedDate": "2026-12-07 23:01:00",
+    "sourceUrl": "https://www.news.com.au/finance/markets/wall-street-launches-23hour-trading-putting-pressure-in-australia-to-follow/news-story/9e6a439492a8e314a0f4be6fed21b67d"
+  },
+  {
+    "_id": "international-ongoing-china-india-border-tensions-keep-the-himal-2",
+    "title": "Ongoing China-India border tensions keep the Himalayan frontier on edge",
+    "slug": "ongoing-china-india-border-tensions-keep-the-himal",
+    "content": "ONLY AVAILABLE IN PAID PLANS",
+    "excerpt": "Decades after the 1962 conflict, the China-India border remains volatile with ongoing military build-up, contested villages, and diplomatic friction, raising the risk of further clashes in the Himalay",
+    "author": "Hamslivenews",
+    "category": {
+      "name": "International",
+      "slug": "international",
+      "icon": "🌍",
+      "color": "#7c3aed"
+    },
+    "imageUrl": "/news-images/international-ongoing-china-india-border-tensions-keep-the-himal-2.jpg",
+    "publishedDate": "2026-12-07 23:00:51",
+    "sourceUrl": "https://www.hamslive.com/news/2026/12/ongoing-china-india-border-tensions-keep-the-himalayan-frontier-on-edge/"
+  },
+  {
     "_id": "business-the-spirit-of-my-ancestors-syrian-entrepreneurs-co-0",
     "title": "'The spirit of my ancestors': Syrian entrepreneurs come home, two years after Assad",
     "slug": "the-spirit-of-my-ancestors-syrian-entrepreneurs-co",
@@ -151,57 +202,6 @@
     "imageUrl": "/news-images/cybersecurity-you-dont-need-to-panic-about-encryption-but-compan-2.jpg",
     "publishedDate": "2026-12-07 10:21:07",
     "sourceUrl": "https://abcnews.com/US/panic-encryption-companies-prepare-coming/story?id=138708020"
-  },
-  {
-    "_id": "international-scheffler-wins-in-the-bahamas-again-and-ex-liv-pla-0",
-    "title": "Scheffler wins in the Bahamas again and ex-LIV players Niemann and Puig win European tour starts",
-    "slug": "scheffler-wins-in-the-bahamas-again-and-ex-liv-pla",
-    "content": "ONLY AVAILABLE IN PAID PLANS",
-    "excerpt": "NASSAU, Bahamas (AP) — The return of Tiger Woods ended with a reminder that Scottie Scheffler never goes away. Scheffler was better than ever Sunday in the Hero World Challenge when he closed with an ",
-    "author": "Winnipegfreepress",
-    "category": {
-      "name": "International",
-      "slug": "international",
-      "icon": "🌍",
-      "color": "#7c3aed"
-    },
-    "imageUrl": "/news-images/international-scheffler-wins-in-the-bahamas-again-and-ex-liv-pla-0.jpg",
-    "publishedDate": "2026-12-06 23:48:32",
-    "sourceUrl": "https://www.winnipegfreepress.com/sports/golf/2026/12/06/scheffler-wins-in-the-bahamas-again-and-ex-liv-players-niemann-and-puig-win-european-tour-starts"
-  },
-  {
-    "_id": "international-us-iran-war-live-updates-us-and-iran-report-separa-1",
-    "title": "US-Iran War Live Updates: US and Iran report separate tanker attacks around Hormuz",
-    "slug": "us-iran-war-live-updates-us-and-iran-report-separa",
-    "content": "The global energy market and international diplomatic community were jolted this morning as Washington and Tehran issued conflicting statements concerning maritime security near the Strait of Hormuz. According to initial reports, at least two commercial vessels experienced sudden explosions and structural damage while navigating the narrow international shipping lane. US naval forces operating in the region quickly responded to distress calls, while Iranian state media simultaneously blamed hostile foreign actors for targeting an Iranian-flagged vessel. The conflicting narratives have deepened an already profound geopolitical mistrust, leaving maritime insurers and commercial shipping companies on high alert.\n\nThe Strait of Hormuz is undeniably one of the most vital geopolitical choke points on Earth, handling roughly a fifth of the world’s petroleum consumption daily. Any disruption to this narrow waterway, which connects the Persian Gulf with the Gulf of Oman, immediately reverberates through global stock exchanges and energy markets. Tensions in this corridor have steadily deteriorated over the past several years, fueled by the collapse of the Iran nuclear deal and subsequent reimposition of crippling economic sanctions. Military posturing, drone surveillance incidents, and previous tanker sabotage events have long established the region as a powder keg waiting for a spark.\n\nAs details of the latest maritime incidents continue to trickle in, governments across Asia and Europe are convening emergency security cabinet meetings to assess the fallout. India, which heavily relies on Middle Eastern crude oil imports to sustain its booming economy, has expressed deep concern over the safety of commercial sea lanes. Major shipping conglomerates are currently advising their captains to temporarily pause transits through the Strait until the security situation stabilizes and naval escorts can be guaranteed. Economic analysts warn that sustained disruptions in this corridor could trigger inflationary shocks worldwide, severely impacting post-pandemic economic recovery efforts.\n\nDefense analysts and geopolitical experts suggest that these parallel attacks could either be a prelude to direct military escalation or a high-stakes signaling campaign by regional adversaries. Dr. Elena Vance, a senior fellow at the Institute for Global Maritime Security, notes that the ambiguity surrounding the attacks plays directly into a strategy of plausible deniability. \"When both sides report simultaneous incidents, establishing the truth becomes secondary to the immediate narrative warfare that shapes public opinion and market panic,\" Vance explained. She emphasized that international mediation channels must be activated immediately to prevent tactical misunderstandings from cascading into a full-scale regional war.\n\nThe immediate imperative for international bodies, including the United Nations Security Council, is to de-escalate rhetoric and demand independent investigations into the damaged vessels. Diplomatic envoys from neutral European and Middle Eastern nations are reportedly working behind the scenes to establish a de-confliction hotline between Washington and Tehran. However, the path forward remains perilous as domestic political pressures in both countries constrain leaders from appearing weak in the face of perceived aggression. Navigating this diplomatic minefield will require immense patience and precise intelligence-sharing to ensure that a localized maritime incident does not ignite a catastrophic global conflict.\n\nUltimately, the unfolding situation near the Strait of Hormuz serves as a stark reminder of the fragility inherent in global energy supply chains and maritime commerce. As SamacharX continues to monitor this developing story, our bureau in Washington and regional correspondents in the Middle East will provide continuous updates. The coming hours will be critical in determining whether diplomatic intervention can prevail over military posturing or if the world is indeed entering a darker era of maritime conflict. Readers are advised to stay tuned to our live coverage portal for the latest breaking developments, expert analysis, and market responses.",
-    "excerpt": "Tensions in the Middle East have escalated dangerously following unverified reports from both the United States and Iran regarding separate oil tanker attacks near the strategic Strait of Hormuz. The twin incidents have immediately rattled global ene...",
-    "author": "Indianexpress",
-    "category": {
-      "name": "International",
-      "slug": "international",
-      "icon": "🌍",
-      "color": "#7c3aed"
-    },
-    "imageUrl": "/news-images/international-us-iran-war-live-updates-us-and-iran-report-separa-1.jpg",
-    "publishedDate": "2026-12-06 23:48:04",
-    "sourceUrl": "https://indianexpress.com/article/world/us-iran-war-live-updates-israel-coalition-eisenkot-netanyahu-goverment-hormuz-attack-india-oil-prices-today-10994471/"
-  },
-  {
-    "_id": "international-farming-on-mars-inside-nasas-plan-to-grow-strawber-2",
-    "title": "Farming on Mars? Inside NASA’s plan to grow strawberries, cucumbers, lemon basil in space",
-    "slug": "farming-on-mars-inside-nasas-plan-to-grow-strawber",
-    "content": "As space exploration transitions from short-term orbital missions to permanent habitation on the Moon and eventual voyages to Mars, the challenge of astronaut nutrition has taken center stage. Historically, space crews have relied entirely on pre-packaged, freeze-dried rations that degrade in nutritional quality and flavor over time. To ensure optimal health on multi-year journeys, NASA researchers recognized that packaged foods alone would be insufficient to sustain human crews safely. Growing fresh produce in transit is no longer merely a futuristic science fiction trope, but an absolute physiological necessity for deep-space pioneers.\n\nAt the heart of this agricultural revolution is the advanced plant habitat technology currently being refined at specialized research facilities on Earth. Cultivating crops in space requires replicating optimal environmental conditions, including precisely calibrated LED lighting, automated watering systems, and advanced atmospheric controls. Unlike traditional terrestrial farming, space agriculture must function within closed-loop life support systems where every drop of water and nutrient is meticulously recycled. Researchers are experimenting with specialized nutrient delivery methods that bypass the need for heavy terrestrial soil, utilizing hydroponic and aeroponic techniques instead.\n\nThe selection of specific crops such as strawberries, cucumbers, and lemon basil is the result of rigorous nutritional and psychological analysis by NASA scientists. Strawberries offer a high concentration of antioxidants and Vitamin C, which are known to degrade rapidly in standard spaceflight rations. Cucumbers provide high water content and refreshing hydration, while lemon basil delivers a powerful sensory boost to combat menu fatigue. Sensory deprivation and taste bud dulling are common complaints among astronauts, making aromatic herbs like lemon basil crucial for maintaining appetite and morale during isolated missions.\n\nProminent space biologists and agricultural scientists emphasize that these experiments serve a dual purpose for both space exploration and terrestrial sustainability. By learning how to grow crops with minimal water and extreme efficiency in space, researchers are unlocking valuable insights for farming in drought-ridden and climate-stressed regions on Earth. Controlled-environment agriculture, heavily utilized in these NASA programs, represents the cutting edge of modern food production science. These overlapping benefits demonstrate how pushing the boundaries of interplanetary travel directly yields practical solutions for global challenges.\n\nLooking ahead, the successful deployment of these extraterrestrial gardens will mark a monumental milestone in human history and space colonization. Upcoming Artemis missions to the lunar surface will likely serve as the primary testing ground for these agricultural technologies before any human boots touch Martian soil. Astronauts in the coming decade may soon enjoy the unprecedented luxury of harvesting their own fresh salads millions of miles away from home. Ultimately, mastering the art of farming on Mars will transform humanity into a multi-planetary species capable of sustaining life far beyond our cradle of Earth.",
-    "excerpt": "NASA is boldly expanding humanity's agricultural horizons by developing advanced technologies to cultivate fresh produce like strawberries, cucumbers, and lemon basil in deep space. This groundbreaking initiative aims to provide astronauts with essen...",
-    "author": "Toi",
-    "category": {
-      "name": "International",
-      "slug": "international",
-      "icon": "🌍",
-      "color": "#7c3aed"
-    },
-    "imageUrl": "/news-images/international-farming-on-mars-inside-nasas-plan-to-grow-strawber-2.jpg",
-    "publishedDate": "2026-12-06 23:47:31",
-    "sourceUrl": "https://timesofindia.indiatimes.com/etimes/trending/farming-on-mars-inside-nasas-plan-to-grow-strawberries-cucumbers-lemon-basil-in-space/articleshow/136511477.cms"
   },
   {
     "_id": "entertainment-javed-akhtar-explains-difference-between-cinematic-0",
