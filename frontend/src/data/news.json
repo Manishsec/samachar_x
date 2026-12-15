@@ -1,5 +1,56 @@
 [
   {
+    "_id": "technology-canadas-digital-economy-reaches-276-million-worker-0",
+    "title": "Canada's Digital Economy Reaches 2.76 Million Workers as AI Reshapes Skills and Job Growth Moves Beyond Tech",
+    "slug": "canadas-digital-economy-reaches-276-million-worker",
+    "content": "ONLY AVAILABLE IN PAID PLANS",
+    "excerpt": "Canada’s digital economy now employs approximately one in eight Canadian workers and generates nearly one-sixth of the country’s economic output.",
+    "author": "Bnnbloomberg Ca",
+    "category": {
+      "name": "Technology",
+      "slug": "technology",
+      "icon": "💻",
+      "color": "#0891b2"
+    },
+    "imageUrl": "/news-images/technology-canadas-digital-economy-reaches-276-million-worker-0.jpg",
+    "publishedDate": "2026-12-14 14:17:59",
+    "sourceUrl": "https://www.bnnbloomberg.ca/press-releases/2026/12/14/canadas-digital-economy-reaches-276-million-workers-as-ai-reshapes-skills-and-job-growth-moves-beyond-tech/"
+  },
+  {
+    "_id": "technology-trumps-florida-g20-summit-will-have-a-mar-a-lago-d-1",
+    "title": "Trump's Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders",
+    "slug": "trumps-florida-g20-summit-will-have-a-mar-a-lago-d",
+    "content": "ONLY AVAILABLE IN PAID PLANS",
+    "excerpt": "DORAL, Fla. (AP) — World leaders are gathering Monday at President Donald Trump's swanky Miami-area golf club for the start of two days of talks that are expected to touch on governance of artificial ",
+    "author": "Cw39",
+    "category": {
+      "name": "Technology",
+      "slug": "technology",
+      "icon": "💻",
+      "color": "#0891b2"
+    },
+    "imageUrl": "/news-images/technology-trumps-florida-g20-summit-will-have-a-mar-a-lago-d-1.jpg",
+    "publishedDate": "2026-12-14 14:15:06",
+    "sourceUrl": "https://cw39.com/news/u-s-news/ap-us-news/ap-trumps-florida-g20-summit-will-have-a-mar-a-lago-dinner-party-but-some-missing-leaders/"
+  },
+  {
+    "_id": "technology-trumps-florida-g20-summit-will-have-a-mar-a-lago-d-2",
+    "title": "Trump's Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders",
+    "slug": "trumps-florida-g20-summit-will-have-a-mar-a-lago-d",
+    "content": "The announcement of the Florida-based summit marks a unique departure from traditional international diplomatic venues, bringing the world's leading economies directly to the private Palm Beach club. Organizers have pulled out all the stops to ensure the event showcases American hospitality, culminating in what is expected to be a lavish dinner party for attending dignitaries. This blending of private luxury real estate with high-stakes international diplomacy has sparked lively debates among political analysts regarding protocol and optics. Despite the unconventional setting, the summit remains a crucial platform for addressing pressing economic challenges and forging bilateral agreements between participating nations.\n\nPreparations for the summit have been moving at a rapid pace since the location was officially confirmed by administration officials earlier this year. Security protocols have been drastically increased across South Florida, with local law enforcement and federal agencies coordinating to manage the massive influx of international delegations. The Mar-a-Lago estate, long known as the \"Winter White House,\" has undergone extensive logistical modifications to accommodate the sprawling press corps, security details, and ancillary meetings required for a modern G20 event. While past summits have typically been held in convention centers or neutral government facilities, this administration is deliberately leaning into its preferred home turf to project strength and personal engagement.\n\nHowever, the guest list has become a major talking point as confirmation deadlines pass and several prominent heads of state announce they will not be making the trip to Florida. Analysts note that absences among key leaders can sometimes dilute the efficacy of multilateral declarations, shifting the focus instead toward smaller, bilateral sideline negotiations. While some leaders have cited scheduling conflicts or domestic political pressures for skipping the event, foreign policy experts suggest that the unconventional venue choice may also play a role in their calculus. Even with these high-profile vacancies, the summit is still expected to draw robust representation from critical global economic powerhouses eager to engage with the United States.\n\nInternational relations experts offer mixed reactions to the decision to host the premier economic summit at a private presidential property. Proponents argue that the intimate and relaxed setting of Mar-a-Lago could foster more candid conversations and help break through traditional diplomatic stalemates during the proceedings. Conversely, critics and ethics watchdogs have raised concerns over the blending of private commercial interests with official state business, questioning the optics of hosting foreign leaders at a club owned by the sitting president. These contrasting viewpoints highlight the ongoing tension surrounding transparency and protocol in contemporary American foreign policy administration.\n\nLooking ahead, the success of the Florida G20 summit will ultimately be measured by the tangible policy outcomes and trade frameworks agreed upon during the intense days of negotiation. As delegations converge on the Sunshine State, the spotlight will remain intensely fixed on how effectively the remaining leaders can bridge divides without the presence of their absent peers. Following the conclusion of the marquee dinner party and the formal closing sessions, the international community will parse the final communique for signs of shifting global alliances. Ultimately, this unconventional summit will likely set a new precedent for how modern leaders approach the intersection of personal branding and multilateral diplomacy.",
+    "excerpt": "President Donald Trump is set to host the upcoming G20 summit at his exclusive Mar-a-Lago resort in Florida, promising a high-profile gathering featuring a signature gala dinner party. However, the prestigious event is already drawing significant att...",
+    "author": "Wjbf",
+    "category": {
+      "name": "Technology",
+      "slug": "technology",
+      "icon": "💻",
+      "color": "#0891b2"
+    },
+    "imageUrl": "/news-images/technology-trumps-florida-g20-summit-will-have-a-mar-a-lago-d-2.jpg",
+    "publishedDate": "2026-12-14 14:15:06",
+    "sourceUrl": "https://www.wjbf.com/news/national/ap-us-news/ap-trumps-florida-g20-summit-will-have-a-mar-a-lago-dinner-party-but-some-missing-leaders/"
+  },
+  {
     "_id": "cybersecurity-woolworths-slump-and-sinking-oil-prices-push-austr-0",
     "title": "Woolworths slump and sinking oil prices push Australian sharemarket lower",
     "slug": "woolworths-slump-and-sinking-oil-prices-push-austr",
@@ -100,57 +151,6 @@
     "imageUrl": "/news-images/sports-bbc-viewers-issue-same-complaint-during-sports-per-2.jpg",
     "publishedDate": "2026-12-13 17:51:00",
     "sourceUrl": "https://www.express.co.uk/sport/othersport/2273827/BBC-Sports-Personality-of-the-Year-complain"
-  },
-  {
-    "_id": "technology-cloud-orchestration-market-to-reach-us580-billion--0",
-    "title": "Cloud Orchestration Market to Reach US$58.0 Billion by 2033 as IBM Expands AI-Powered Hybrid Cloud Management, BMC Signs Five-Year AWS Collaboration and Pulumi Launches Autonomous Infrastructure Agents",
-    "slug": "cloud-orchestration-market-to-reach-us580-billion-",
-    "content": "The rapid expansion of the cloud orchestration sector marks a critical turning point for modern enterprises that are currently juggling multiple cloud service providers. As businesses increasingly adopt hybrid and multi-cloud strategies, the complexity of managing disparate environments has grown exponentially, creating a pressing need for centralized automation. Cloud orchestration tools act as the central nervous system for these operations, seamlessly coordinating workloads, provisioning resources, and ensuring consistent security policies across public, private, and edge infrastructures. This latest market valuation underscores the indispensable nature of these platforms in today's digital-first corporate landscape, where operational agility can make or break a company's market competitiveness.\n\nIBM has positioned itself at the forefront of this technological evolution by aggressively expanding its AI-powered hybrid cloud management portfolio. By integrating advanced machine learning algorithms into its core orchestration platforms, Big Blue is enabling enterprises to predict bottlenecks, optimize resource allocation in real time, and drastically reduce human error. These AI-driven capabilities allow IT teams to automate complex deployment workflows that previously required manual intervention, freeing up valuable engineering hours for high-value innovation. Furthermore, IBM's focus on hybrid environments ensures that legacy on-premise systems can communicate fluidly with cutting-edge public cloud architectures without compromising security or compliance standards.\n\nSimultaneously, the competitive landscape is being reshaped by major strategic alliances, evidenced by BMC's recent announcement of a landmark five-year collaboration with Amazon Web Services (AWS). This multi-year pact is designed to deeply integrate BMC's powerful service management and automation tools with AWS's vast global cloud infrastructure, creating a powerhouse synergy for enterprise customers. Through this partnership, joint clients will benefit from enhanced visibility, tighter operational control, and accelerated migration pathways as they scale their cloud native applications. Such high-profile collaborations demonstrate how traditional software giants are aligning themselves closely with hyperscale cloud providers to capture a larger share of the booming orchestration market.\n\nAdding another layer of innovation to the industry, Pulumi has recently launched its revolutionary autonomous infrastructure agents, signaling a giant leap toward self-managing cloud environments. These intelligent agents are capable of autonomously detecting infrastructure drift, proposing necessary code adjustments, and executing remediation tasks with minimal human oversight. By leveraging generative AI and infrastructure-as-code principles, Pulumi is dramatically lowering the barrier to entry for managing hyper-scale cloud deployments securely. Industry observers note that this development represents the nascent stages of truly autonomous IT operations, where software actively maintains its own optimal state based on high-level business intents.\n\nTechnology analysts and enterprise CIOs alike view these compounding developments as a necessary maturation of the enterprise cloud ecosystem. As organizations face mounting economic pressures to do more with less, the automation and efficiency promised by advanced cloud orchestration are no longer just nice-to-have features, but essential operational necessities. The convergence of artificial intelligence, deep industry partnerships, and autonomous tooling means that IT departments will transition from reactive firefighters to strategic architects of digital growth. Consequently, the journey toward the US$58.0 billion valuation by 2033 will likely be defined by continuous innovation, fierce market competition, and an unrelenting pursuit of operational perfection in the cloud.",
-    "excerpt": "The global cloud orchestration market is projected to skyrocket to an impressive US$58.0 billion by 2033, driven by a surge in enterprise demand for sophisticated multi-cloud management solutions. Industry leaders such as IBM, BMC, and Pulumi are spe...",
-    "author": "Openpr",
-    "category": {
-      "name": "Technology",
-      "slug": "technology",
-      "icon": "💻",
-      "color": "#0891b2"
-    },
-    "imageUrl": "/news-images/technology-cloud-orchestration-market-to-reach-us580-billion--0.jpg",
-    "publishedDate": "2026-12-13 15:52:48",
-    "sourceUrl": "https://www.openpr.com/news/4714631/cloud-orchestration-market-to-reach-us-58-0-billion-by-2033-as"
-  },
-  {
-    "_id": "technology-vietnam-international-defence-expo-2026-opens-up-p-1",
-    "title": "Vietnam International Defence Expo 2026 opens up prospects for cooperation in defence industry",
-    "slug": "vietnam-international-defence-expo-2026-opens-up-p",
-    "content": "HANOI — Preparations are already in high gear for the highly anticipated Vietnam International Defence Expo 2026, an event that promises to redefine strategic partnerships across the Asia-Pacific region. As global defense markets increasingly pivot toward digital integration and smart technologies, this upcoming exhibition offers a timely stage for industry leaders to unveil their latest innovations. Organizers have emphasized that the expo will focus heavily on sustainable defense solutions, dual-use technologies, and advanced manufacturing capabilities that meet modern security demands. With delegations from dozens of countries expected to attend, the event underscores Vietnam's rising stature as a neutral and reliable hub for international defense dialogue and trade.\n\nBuilding upon the resounding success of its preceding iterations, the 2026 expo reflects Vietnam's broader strategy of defense modernization and industrial self-reliance. Over the past decade, the Southeast Asian nation has steadily upgraded its armed forces while simultaneously fostering a domestic defense manufacturing sector capable of international collaboration. This year's exhibition will feature expansive indoor and outdoor display areas, allowing international aerospace, naval, and land-systems giants to demonstrate their state-of-the-art equipment. Furthermore, the expo aims to facilitate direct business-to-business matchmaking sessions, enabling local enterprises to integrate into global supply chains and co-develop next-generation defense technologies.\n\nA central theme of the 2026 exhibition will be the convergence of traditional military hardware with emerging digital technologies such as artificial intelligence, cyber defense, and autonomous systems. Industry analysts note that modern warfare is undergoing a profound paradigm shift, where software resilience and real-time data analytics are just as critical as heavy armor and firepower. Exhibitors are expected to showcase advanced command-and-control networks, unmanned aerial vehicles, and sophisticated radar systems designed to address contemporary asymmetric threats. By highlighting these high-tech solutions, the expo provides a crucial window into the future of military preparedness and regional stability.\n\nProminent defense analysts and geopolitical experts suggest that the expo arrives at a critical juncture for regional security architecture, offering a constructive channel for multilateral engagement. In an era marked by shifting geopolitical dynamics and complex supply chain vulnerabilities, platforms like the Vietnam International Defence Expo facilitate essential trust-building among nations. International delegations are expected to use the sidelines of the exhibition to conduct bilateral meetings, discussing joint training exercises, humanitarian assistance frameworks, and technological transfer agreements. Such diplomatic and industrial exchanges are widely viewed as vital instruments for maintaining peace and maritime security in the vital Indo-Pacific corridor.\n\nLooking beyond the immediate exhibition floor, the long-term implications of the 2026 expo extend deeply into Vietnam's economic and technological development landscape. The influx of global defense contractors and technology firms is expected to catalyze local research and development initiatives, driving innovation across both military and civilian sectors. Educational institutions and engineering firms in Vietnam are already preparing to leverage partnerships forged during the event to train the next generation of high-tech specialists. These collaborative ventures will likely yield lasting benefits, positioning the host nation not merely as a buyer of defense equipment, but as an active contributor to global technological progress.\n\nUltimately, the Vietnam International Defence Expo 2026 stands as a testament to the nation's proactive approach to international integration and modernization. By successfully convening global defense leaders, innovators, and policymakers under one roof, Vietnam reinforces its role as a constructive participant in shaping a secure and stable future. As the event draws closer, anticipation continues to build across the international community for what promises to be a landmark showcase of defense diplomacy and technological excellence. The outcomes generated in Hanoi during this premier event will undoubtedly resonate throughout the global defense industry for years to come.",
-    "excerpt": "The upcoming Vietnam International Defence Expo 2026 is poised to serve as a pivotal platform for fostering international collaboration and advancing technological exchange within the global defense sector. By bringing together defense manufacturers,...",
-    "author": "Vietnamplus",
-    "category": {
-      "name": "Technology",
-      "slug": "technology",
-      "icon": "💻",
-      "color": "#0891b2"
-    },
-    "imageUrl": "/news-images/technology-vietnam-international-defence-expo-2026-opens-up-p-1.jpg",
-    "publishedDate": "2026-12-13 15:50:05",
-    "sourceUrl": "https://en.vietnamplus.vn/vietnam-international-defence-expo-2026-opens-up-prospects-for-cooperation-in-defence-industry-post357117.vnp"
-  },
-  {
-    "_id": "technology-facts-about-dpa-figures-history-2",
-    "title": "Facts about dpa: Figures & history",
-    "slug": "facts-about-dpa-figures-history",
-    "content": "Founded in the aftermath of the Second World War in 1949, dpa was established with the core mission of providing an independent, unbiased news source for a democratizing Germany. Over the subsequent decades, the agency transformed from a regional wire service into a truly global player, expanding its bureaus across major international capitals. This remarkable growth was fueled by an unwavering commitment to journalistic integrity, fact-checking, and the rapid delivery of verified information to media outlets worldwide. Today, the cooperative structure of dpa ensures that its editorial independence remains fiercely protected by its diverse stakeholder base, which includes major publishing houses and broadcasters.\n\nIn terms of sheer scale, the figures associated with dpa illustrate a massive operational footprint that spans multiple continents and languages. The agency employs hundreds of dedicated journalists, photographers, and technicians who produce thousands of stories, images, and graphics every single day. Operating around the clock, dpa’s global network ensures that breaking news is covered comprehensively, whether it involves European political developments, global financial markets, or international cultural events. Furthermore, the agency's subscriber base encompasses thousands of traditional print newspapers, digital media platforms, and broadcasting corporations that rely daily on its authoritative feeds.\n\nBeyond its traditional text and photo services, dpa has aggressively adapted to the digital age by embracing cutting-edge communication technologies and multimedia formats. The integration of advanced data journalism tools, automated news generation, and high-definition video production has allowed the agency to stay ahead of rapidly shifting consumer demands. By investing heavily in robust digital infrastructure, dpa ensures that its subscribers receive not just raw text, but fully packaged multimedia content optimized for modern web and mobile consumption. This technological pivot has safeguarded the agency's relevance in an era dominated by social media algorithms and instantaneous, citizen-led reporting.\n\nIndustry analysts and media experts frequently praise dpa for successfully balancing the traditional tenets of journalism with the fast-paced demands of modern digital publishing. According to veteran media scholars, the agency's ability to maintain strict editorial standards while modernizing its technical delivery is a masterclass in institutional resilience. Critics and supporters alike note that in an age plagued by misinformation and hyper-partisan content, trusted institutional wires like dpa serve as vital anchors of objective reality. Media economists emphasize that cooperative models such as dpa's offer a sustainable pathway for high-quality journalism to survive and thrive amidst ongoing industry disruptions.\n\nLooking toward the horizon, dpa is currently positioning itself to navigate the complex challenges and opportunities presented by artificial intelligence and emerging global data regulations. Leadership at the agency has outlined strategic initiatives aimed at harnessing machine learning responsibly to enhance news gathering and editorial efficiency without compromising human oversight. As the global media ecosystem continues to undergo profound transformations, dpa remains steadfastly committed to its foundational principles of speed, accuracy, and independence. Ultimately, the agency's enduring legacy and forward-thinking adaptability ensure it will continue to be a cornerstone of international journalism for generations to come.",
-    "excerpt": "As one of the world's leading independent news agencies, Deutsche Presse-Agentur (dpa) has spent decades shaping the landscape of global journalism through accurate and timely reporting. This comprehensive overview explores the foundational figures, ...",
-    "author": "Dpa",
-    "category": {
-      "name": "Technology",
-      "slug": "technology",
-      "icon": "💻",
-      "color": "#0891b2"
-    },
-    "imageUrl": "/news-images/technology-facts-about-dpa-figures-history-2.jpg",
-    "publishedDate": "2026-12-13 15:48:18",
-    "sourceUrl": "https://www.dpa.com/en/about-dpa/figures-history"
   },
   {
     "_id": "national-telangana-cm-revanth-reddy-directs-officials-to-sp-0",
