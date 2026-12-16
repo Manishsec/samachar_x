@@ -1,6 +1,23 @@
 [
   {
-    "_id": "cybersecurity-nestle-probes-alleged-data-breach-after-80-million-0",
+    "_id": "cybersecurity-australias-hacking-crisis-a-sign-of-ai-powered-att-0",
+    "title": "Australia's hacking crisis a sign of AI-powered attacks to come, experts warn",
+    "slug": "australias-hacking-crisis-a-sign-of-ai-powered-att",
+    "content": "ONLY AVAILABLE IN PAID PLANS",
+    "excerpt": "SYDNEY: A barrage of cyberattacks striking Australia is just the opening salvo in a new age of AI-boosted hacking, security experts told AFP, warning of worse to come. Hackers have...",
+    "author": "Kuwaittimes",
+    "category": {
+      "name": "Cybersecurity",
+      "slug": "cybersecurity",
+      "icon": "🔒",
+      "color": "#475569"
+    },
+    "imageUrl": "/news-images/cybersecurity-australias-hacking-crisis-a-sign-of-ai-powered-att-0.jpg",
+    "publishedDate": "2026-12-16 06:41:00",
+    "sourceUrl": "https://kuwaittimes.com/article/55646/world/australias-hacking-crisis-a-sign-of-ai-powered-attacks-to-come-experts-warn/"
+  },
+  {
+    "_id": "cybersecurity-nestle-probes-alleged-data-breach-after-80-million-1",
     "title": "Nestle probes alleged data breach after $80 million ransom demand",
     "slug": "nestle-probes-alleged-data-breach-after-80-million",
     "content": "ONLY AVAILABLE IN PAID PLANS",
@@ -12,12 +29,12 @@
       "icon": "🔒",
       "color": "#475569"
     },
-    "imageUrl": "/news-images/cybersecurity-nestle-probes-alleged-data-breach-after-80-million-0.jpg",
+    "imageUrl": "/news-images/cybersecurity-nestle-probes-alleged-data-breach-after-80-million-1.jpg",
     "publishedDate": "2026-12-16 05:07:28",
     "sourceUrl": "https://eveningstandard.in/nestle-probes-alleged-data-breach-after-80-million-ransom-demand/"
   },
   {
-    "_id": "cybersecurity-connecticut-unemployment-system-may-remain-down-fo-1",
+    "_id": "cybersecurity-connecticut-unemployment-system-may-remain-down-fo-2",
     "title": "Connecticut unemployment system may remain down for several days after cyberattack",
     "slug": "connecticut-unemployment-system-may-remain-down-fo",
     "content": "ONLY AVAILABLE IN PAID PLANS",
@@ -29,26 +46,9 @@
       "icon": "🔒",
       "color": "#475569"
     },
-    "imageUrl": "/news-images/cybersecurity-connecticut-unemployment-system-may-remain-down-fo-1.jpg",
+    "imageUrl": "/news-images/cybersecurity-connecticut-unemployment-system-may-remain-down-fo-2.jpg",
     "publishedDate": "2026-12-16 02:35:08",
     "sourceUrl": "https://newspub.live/northeast/connecticut/connecticut-unemployment-system-may-remain-down-for-several-days-after-cyberattack/"
-  },
-  {
-    "_id": "cybersecurity-origin-energy-caught-up-in-cyber-chaos-2",
-    "title": "Origin Energy caught up in cyber chaos",
-    "slug": "origin-energy-caught-up-in-cyber-chaos",
-    "content": "Origin Energy, one of Australia's largest energy retailers and generators, has confirmed it is managing a cybersecurity incident as part of a broader wave of digital disruptions hitting the country. The breach highlights the persistent vulnerability of essential service providers to malicious cyber actors operating across global networks. While company representatives have moved quickly to reassure customers, the exact nature and origin of the intrusion remain under active investigation. Initial reports suggest that internal monitoring systems successfully flagged anomalous network activity, triggering immediate emergency protocols across the utility provider's IT infrastructure.\n\nThis latest digital security scare arrives amid a troubling surge in cyber attacks targeting critical infrastructure and public institutions throughout Australia. Just recently, separate incidents involving sophisticated phone scams and data breaches have compromised entities ranging from legal aid services to major corporate enterprises. Cybersecurity authorities note that utility providers and energy grids are prime targets for state-sponsored hackers and cybercriminal syndicates seeking to disrupt societal stability or extort large ransoms. The cumulative effect of these concurrent breaches has placed unprecedented pressure on federal and state incident response teams.\n\nIn response to the escalating threat landscape, Origin Energy has deployed specialized cybersecurity response teams to secure its core networks and protect sensitive customer data. The company has emphasized that essential power generation and energy supply operations continue to function without interruption, shielding households from immediate physical impacts. However, corporate communications departments are working around the clock to provide transparent updates to stakeholders, regulators, and affected patrons. Cybersecurity analysts are closely monitoring the situation to determine whether proprietary operational data or personal customer information has been exfiltrated during the breach.\n\nIndustry experts and digital security analysts have expressed deep concern over the relentless frequency of high-profile cyber incidents plaguing the Australian corporate sector. Many specialists argue that traditional perimeter defenses are no longer sufficient against modern, persistent threat groups who leverage social engineering and zero-day exploits. The Australian Cyber Security Centre has repeatedly urged organizations across all sectors to adopt zero-trust architectures and enhance multi-factor authentication protocols. Despite these warnings, many legacy systems within critical infrastructure sectors remain vulnerable due to the immense complexity of updating interconnected operational technology.\n\nThe unfolding situation at Origin Energy carries profound implications for regulatory oversight and corporate governance standards within Australia's energy sector. Lawmakers are facing renewed calls to introduce stricter mandatory reporting timeframes and heavier penalties for companies that fail to maintain adequate cyber hygiene. As the investigation progresses, federal regulators will likely scrutinize the adequacy of the utility's preventative security measures and its incident response readiness. Ultimately, this cyber disruption serves as a stark reminder that Australia's digital borders require constant fortification to withstand an increasingly hostile online environment.",
-    "excerpt": "Energy giant Origin Energy has found itself caught in a growing wave of cyber chaos affecting high-profile Australian organisations. The incident places the nation's critical infrastructure back under the spotlight as cybersecurity experts warn of in...",
-    "author": "News",
-    "category": {
-      "name": "Cybersecurity",
-      "slug": "cybersecurity",
-      "icon": "🔒",
-      "color": "#475569"
-    },
-    "imageUrl": "/news-images/cybersecurity-origin-energy-caught-up-in-cyber-chaos-2.jpg",
-    "publishedDate": "2026-12-16 01:13:00",
-    "sourceUrl": "https://www.news.com.au/technology/online/hacking/hackers-target-nsw-legal-aid-in-dupe-phone-call-as-cyber-breaches-hit-aussie-organisations/news-story/4993fcb5f6e76c938ec6667b49f5a82b"
   },
   {
     "_id": "national-g20-leaders-diverge-from-trump-before-he-dines-wit-0",
