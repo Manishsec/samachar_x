@@ -1,5 +1,56 @@
 [
   {
+    "_id": "cybersecurity-banks-step-up-hiring-of-white-hat-hackers-amid-ai--0",
+    "title": "Banks step up hiring of white-hat hackers amid AI cyberthreats",
+    "slug": "banks-step-up-hiring-of-white-hat-hackers-amid-ai-",
+    "content": "ONLY AVAILABLE IN PAID PLANS",
+    "excerpt": "Local banks are stepping up efforts to recruit white-hat hackers as lenders seek to strengthen their defenses against increasingly sophisticated cy...",
+    "author": "Koreatimes",
+    "category": {
+      "name": "Cybersecurity",
+      "slug": "cybersecurity",
+      "icon": "🔒",
+      "color": "#475569"
+    },
+    "imageUrl": "/news-images/cybersecurity-banks-step-up-hiring-of-white-hat-hackers-amid-ai--0.jpg",
+    "publishedDate": "2026-12-17 03:12:03",
+    "sourceUrl": "https://www.koreatimes.co.kr/business/banking-finance/20261217/banks-step-up-hiring-of-white-hat-hackers-amid-ai-cyberthreats"
+  },
+  {
+    "_id": "cybersecurity-cyberattacks-surge-across-asia-as-ai-supercharges--1",
+    "title": "Cyberattacks surge across Asia as AI supercharges hacks",
+    "slug": "cyberattacks-surge-across-asia-as-ai-supercharges-",
+    "content": "ONLY AVAILABLE IN PAID PLANS",
+    "excerpt": "Empty supermarket shelves in Australia are the most visible fallout from a recent wave of cyberattacks that officials and experts warn is being supercharged by AI, outpacing government defences across",
+    "author": "Scmp",
+    "category": {
+      "name": "Cybersecurity",
+      "slug": "cybersecurity",
+      "icon": "🔒",
+      "color": "#475569"
+    },
+    "imageUrl": "/news-images/cybersecurity-cyberattacks-surge-across-asia-as-ai-supercharges--1.jpg",
+    "publishedDate": "2026-12-17 03:00:11",
+    "sourceUrl": "https://www.scmp.com/week-asia/politics/article/3378395/cyberattacks-surge-across-asia-ai-supercharges-hacks"
+  },
+  {
+    "_id": "cybersecurity-australias-hacking-crisis-a-sign-of-ai-future-to-c-2",
+    "title": "Australia's hacking crisis a sign of AI future to come",
+    "slug": "australias-hacking-crisis-a-sign-of-ai-future-to-c",
+    "content": "Recent months have seen Australia thrust onto the frontline of a new era in digital warfare, marked by automated cyberattacks of staggering scale and precision. Security officials confirmed that malicious actors are increasingly leveraging generative artificial intelligence to orchestrate multifaceted breaches that bypass traditional security frameworks with ease. Unlike historical cyber incidents that relied heavily on human trial and error, these contemporary incursions utilize machine learning algorithms to scan networks, identify zero-day vulnerabilities, and launch coordinated assaults in mere seconds. The rapid escalation of these incidents has forced both the public and private sectors into an urgent posture of reactive defense, highlighting the growing asymmetry between modern hackers and institutional security teams.\n\nThe roots of this current crisis stretch back across years of accelerating digital transformation, which inadvertently created vast, interconnected attack surfaces ripe for exploitation. As Australian enterprises rushed to migrate their operations to cloud environments and adopt smart technologies, the complexity of securing these networks outpaced regulatory frameworks and workforce readiness. Threat actors, ranging from state-sponsored syndicates to sophisticated cybercriminal cartels, have capitalized on this complexity by deploying AI agents capable of mimicking legitimate user behavior. This blending of automated malicious code with routine network traffic makes detection exceptionally difficult for standard monitoring tools, allowing breaches to fester undetected for weeks.\n\nIn response to the mounting pressure, the Australian federal government has mobilized emergency response teams and collaborated closely with international cybersecurity agencies to trace the origins of the intrusions. Intelligence reports indicate that the tools used in these attacks are becoming democratized, meaning lower-tier criminal groups now possess capabilities that were once exclusive to advanced nation-state actors. Critical sectors, including healthcare, energy, and telecommunications, have borne the brunt of the disruption, leading to temporary service outages and heightened anxiety among citizens regarding data privacy. Authorities have responded by issuing stringent new compliance directives and urging corporations to overhaul their cybersecurity architectures immediately.\n\nLeading voices in the global cybersecurity community have stepped forward to dissect the implications of the Australian crisis, emphasizing that no nation is immune to this technological pivot. Cybersecurity researchers note that we have officially crossed a threshold where human-driven defense mechanisms alone are no longer sufficient to protect critical infrastructure. Experts are strongly advocating for a paradigm shift toward AI-powered defensive systems that can autonomously neutralize threats at machine speed. Without a synchronized, global investment in cognitive security platforms, organizations will continue to find themselves outmatched by adversaries who operate without ethical boundaries or operational delays.\n\nLooking ahead, the fallout from Australia's ongoing hacking crisis will likely serve as a watershed moment for international cyber policy and digital defense standards. Policymakers in Canberra and allied capitals are already drafting legislation aimed at holding corporate boards more accountable for cyber negligence while simultaneously funding next-generation research initiatives. The lessons learned from this ordeal will undoubtedly reshape how democracies protect their most vital assets against the backdrop of rapid technological advancement. Ultimately, this crisis serves as an undeniable wake-up call that the future of cyber warfare has arrived, demanding an equally sophisticated and unified response from the global community.",
+    "excerpt": "Australia is currently grappling with a severe national cyber crisis that cybersecurity experts are calling a chilling preview of the artificial intelligence-driven threat landscape of the future. The unprecedented wave of sophisticated digital breac...",
+    "author": "Thestar My",
+    "category": {
+      "name": "Cybersecurity",
+      "slug": "cybersecurity",
+      "icon": "🔒",
+      "color": "#475569"
+    },
+    "imageUrl": "/news-images/cybersecurity-australias-hacking-crisis-a-sign-of-ai-future-to-c-2.jpg",
+    "publishedDate": "2026-12-17 03:00:00",
+    "sourceUrl": "https://www.thestar.com.my/tech/tech-news/2026/12/17/australia039s-hacking-crisis-a-sign-of-ai-future-to-come"
+  },
+  {
     "_id": "national-indias-employment-needs-cannot-be-met-by-it-and-gc-0",
     "title": "India’s employment needs cannot be met by IT and GCCs",
     "slug": "indias-employment-needs-cannot-be-met-by-it-and-gc",
@@ -202,57 +253,6 @@
     "imageUrl": "/news-images/sports-india-expands-global-sporting-footprint-with-strat-2.jpg",
     "publishedDate": "2026-12-16 17:30:13",
     "sourceUrl": "https://newsable.asianetnews.com/sports/india-expands-global-sporting-footprint-with-strategic-initiatives-articleshow-nc9m8rc"
-  },
-  {
-    "_id": "cybersecurity-australias-hacking-crisis-a-sign-of-ai-future-to-c-0",
-    "title": "Australia's hacking crisis a sign of AI future to come",
-    "slug": "australias-hacking-crisis-a-sign-of-ai-future-to-c",
-    "content": "Australia is currently grappling with a severe national hacking crisis that has compromised sensitive data across multiple critical sectors, including healthcare, finance, and telecommunications. Government officials have confirmed that the scale and coordination of these recent breaches indicate the involvement of advanced threat actors utilizing cutting-edge methodologies. This unfolding situation has prompted emergency response measures from federal cybersecurity agencies, who are working around the clock to contain the fallout and identify the perpetrators. The widespread nature of the attacks underscores just how deeply interconnected and vulnerable contemporary digital systems remain in the face of persistent adversaries.\n\nWhat makes this particular crisis so alarming to industry veterans is not merely the volume of stolen data, but the unprecedented level of automation and speed exhibited by the attackers. Security analysts investigating the breaches have discovered clear indicators that machine learning algorithms and artificial intelligence were deployed to scout networks, bypass traditional firewalls, and execute lateral movement with minimal human intervention. Traditional defense systems, which rely heavily on signature-based detection and manual response times, were systematically outpaced by these intelligent threat vectors. Consequently, this incident is widely being viewed by technology historians as a watershed moment where theory regarding AI warfare transitioned into harsh reality.\n\nThe roots of this vulnerability stretch back years, as corporations and public institutions rapidly digitized their operations without proportionately scaling their defensive capabilities. Legacy infrastructure, often patched together over decades, frequently contains hidden architectural flaws that modern automated scanning tools can exploit in mere seconds. Furthermore, a persistent global shortage of skilled cybersecurity professionals has left many organizations uniquely unequipped to monitor their networks against sophisticated, AI-augmented campaigns. This widening asymmetry between offense and defense has created a digital Wild West where malicious actors hold a distinct tactical advantage.\n\nIn response to the escalating crisis, Australian lawmakers are accelerating emergency legislation designed to impose stricter cybersecurity mandates on critical infrastructure operators. Industry leaders are being urged to abandon reactive security models in favor of proactive, AI-driven defense systems that can match the speed and adaptability of modern attackers. Several major technology conglomerates have already announced partnerships with the Australian government to share threat intelligence and deploy advanced neural-network-based monitoring tools. These collaborative initiatives aim to create a resilient national security shield capable of neutralizing automated threats before they can inflict catastrophic damage.\n\nCybersecurity experts worldwide are closely monitoring the situation in Australia, recognizing that similar crises are likely awaiting nations that fail to adapt their defense strategies quickly. As artificial intelligence continues to mature, the barrier to entry for launching highly sophisticated, targeted cyberattacks will drop significantly for both rogue states and criminal syndicates. The lessons learned from this ongoing Australian crisis will undoubtedly rewrite the global playbook for digital defense in the coming decade. Ultimately, the events Down Under serve as a stark reminder that the future of cyber warfare is already here, demanding an immediate and decisive evolution in how society protects its most vital digital assets.",
-    "excerpt": "Recent massive cyberattacks across Australia have laid bare the escalating vulnerabilities of modern digital infrastructure in an era defined by rapid technological shifts. Cybersecurity experts are warning that these sophisticated breaches serve as ...",
-    "author": "Techxplore",
-    "category": {
-      "name": "Cybersecurity",
-      "slug": "cybersecurity",
-      "icon": "🔒",
-      "color": "#475569"
-    },
-    "imageUrl": "/news-images/cybersecurity-australias-hacking-crisis-a-sign-of-ai-future-to-c-0.jpg",
-    "publishedDate": "2026-12-16 10:20:01",
-    "sourceUrl": "https://techxplore.com/news/2026-12-australia-hacking-crisis-ai-future.html"
-  },
-  {
-    "_id": "cybersecurity-hong-kong-presses-brokers-to-guard-client-data-as--1",
-    "title": "Hong Kong Presses Brokers to Guard Client Data as Leak Reports Jump 51%",
-    "slug": "hong-kong-presses-brokers-to-guard-client-data-as-",
-    "content": "ONLY AVAILABLE IN PAID PLANS",
-    "excerpt": "Hong Kong's securities regulator told brokers and licensed crypto platforms yesterday (Tuesday) to tighten how they protect client data. Firms should report actual or suspected breaches immediately an",
-    "author": "Financemagnates",
-    "category": {
-      "name": "Cybersecurity",
-      "slug": "cybersecurity",
-      "icon": "🔒",
-      "color": "#475569"
-    },
-    "imageUrl": "/news-images/cybersecurity-hong-kong-presses-brokers-to-guard-client-data-as--1.jpg",
-    "publishedDate": "2026-12-16 10:16:00",
-    "sourceUrl": "https://www.financemagnates.com/forex/regulation/hong-kong-presses-brokers-to-guard-client-data-as-leak-reports-jump-51/"
-  },
-  {
-    "_id": "cybersecurity-nestl-hit-with-lawsuit-as-cyberattack-fallout-esca-2",
-    "title": "Nestlé hit with lawsuit as cyberattack fallout escalates",
-    "slug": "nestl-hit-with-lawsuit-as-cyberattack-fallout-esca",
-    "content": "ONLY AVAILABLE IN PAID PLANS",
-    "excerpt": "Nestlé faces legal action following a major cyberattack that exposed sensitive personal data, with hackers reportedly demanding an $80 million ransom.",
-    "author": "Foodnavigator",
-    "category": {
-      "name": "Cybersecurity",
-      "slug": "cybersecurity",
-      "icon": "🔒",
-      "color": "#475569"
-    },
-    "imageUrl": "/news-images/cybersecurity-nestl-hit-with-lawsuit-as-cyberattack-fallout-esca-2.jpg",
-    "publishedDate": "2026-12-16 09:50:55",
-    "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/16/nestle-faces-us-lawsuit-after-cyberattack-and-80m-ransom-demand/"
   },
   {
     "_id": "business-ai-chip-inflation-is-eu-automakers-next-shock-0",
