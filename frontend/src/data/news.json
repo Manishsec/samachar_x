@@ -1,27 +1,10 @@
 [
   {
-    "_id": "cybersecurity-it-security-news-hourly-summary-2026-12-18-02h-uk--0",
-    "title": "IT Security News Hourly Summary 2026-12-18 02h : UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas and 16 more posts",
-    "slug": "it-security-news-hourly-summary-2026-12-18-02h-uk-",
-    "content": "British commerce is facing an unprecedented digital siege as a succession of targeted cyber incidents paralyzes operations across multiple major retail chains. Coming at the absolute height of the festive shopping season, these attacks have disrupted both online storefronts and physical point-of-sale systems in cities across the United Kingdom. Industry insiders report that threat actors are exploiting vulnerable third-party vendor networks and leveraging sophisticated ransomware strains to maximize financial leverage. The timing of this offensive is calculated to inflict maximum economic damage, forcing retailers into difficult positions regarding ransom demands and operational downtime. \n\nThe latest breaches build upon a troubling twelve-month trajectory of escalating cyber aggression directed specifically at the retail and e-commerce sectors. Retail supply chains, characterized by complex webs of inventory management software, logistics partners, and legacy database systems, have long presented lucrative targets for cybercriminal syndicates. Earlier in the year, cybersecurity intelligence agencies warned that criminal groups were pooling resources and sharing exploit frameworks specifically designed for seasonal retail disruptions. Organizations that deferred essential IT infrastructure updates in favor of short-term cost savings now find themselves uniquely vulnerable to these targeted campaigns.\n\nAs the scope of the hourly security summaries widens, incident response teams are grappling with at least sixteen secondary cyber events detected across interconnected corporate networks. These cascading incidents range from large-scale distributed denial-of-service (DDoS) attacks designed to overwhelm shopping portals to sophisticated credential-stuffing campaigns aimed at customer loyalty accounts. While initial reports focused primarily on storefront availability, deeper forensic analysis reveals potential exfiltration of sensitive consumer data, including encrypted payment tokens and personal contact details. Retail executives have activated emergency incident response frameworks, temporarily taking non-essential systems offline to isolate compromised network segments and prevent lateral movement by the attackers.\n\nLeading cybersecurity experts emphasize that modern retail infrastructure requires a paradigm shift from perimeter defense to continuous threat hunting and Zero Trust architectures. Speaking on the condition of anonymity, veteran incident response consultants noted that legacy systems frequently act as Trojan horses, allowing sophisticated malware to dwell undetected for weeks before triggering a payload. Furthermore, the immense pressure to maintain uninterrupted service during peak trading periods often discourages organizations from immediately disconnecting compromised nodes. This operational dilemma frequently allows threat actors to maintain persistence even as corporate IT departments race to patch identified vulnerabilities.\n\nThe wider economic and regulatory implications of this holiday cyber offensive are expected to resonate well into the new year, prompting rigorous scrutiny from government regulators. Affected retailers face not only immediate revenue losses from halted sales but also potential regulatory investigations under strict data protection laws for failing to secure consumer assets. Consumer advocacy groups have already begun calling for greater transparency regarding the extent of compromised data, adding reputational damage to an already mounting tally of corporate woes. Law enforcement agencies, including the National Cyber Security Centre, are actively coordinating international efforts to trace the origin of the attacks and disrupt the command-and-control infrastructure utilized by the threat actors.\n\nUltimately, this unfolding crisis serves as a stark reminder of the fragile nature of modern digital commerce and the persistent threat posed by financially motivated cyber syndicates. As the United Kingdom retail sector navigates the remainder of the festive season, rebuilding consumer trust and hardening network defenses will remain paramount priorities for corporate boards. Industry stakeholders must fundamentally rethink their approach to supply chain security and seasonal surge planning to prevent similar large-scale disruptions in the future. The resilience demonstrated by these organizations over the coming days will likely define the benchmark for retail cybersecurity preparedness in the years ahead.",
-    "excerpt": "A severe wave of coordinated cyber incidents has struck major United Kingdom retailers just as the crucial Christmas shopping season reaches its peak. Security analysts warn that these digital disruptions threaten supply chains, payment processing sy...",
-    "author": "Itsecuritynews Info",
-    "category": {
-      "name": "Cybersecurity",
-      "slug": "cybersecurity",
-      "icon": "🔒",
-      "color": "#475569"
-    },
-    "imageUrl": "/news-images/cybersecurity-it-security-news-hourly-summary-2026-12-18-02h-uk--0.jpg",
-    "publishedDate": "2026-12-18 01:00:14",
-    "sourceUrl": "https://www.itsecuritynews.info/it-security-news-hourly-summary-2026-12-18-02h-uk-retailers-hit-by-wave-of-cyber-incidents-ahead-of-christmas-and-16-more-posts/"
-  },
-  {
-    "_id": "cybersecurity-why-the-chain-that-bills-itself-as-the-fresh-food--1",
-    "title": "Why the chain that bills itself as the ‘fresh food people’ can no longer guarantee people fresh food",
-    "slug": "why-the-chain-that-bills-itself-as-the-fresh-food-",
+    "_id": "cybersecurity-plugin-hack-hits-ripcurl-bonds-and-kathmandu-spark-0",
+    "title": "Plugin hack hits RipCurl, Bonds and Kathmandu, sparking identity theft fears",
+    "slug": "plugin-hack-hits-ripcurl-bonds-and-kathmandu-spark",
     "content": "ONLY AVAILABLE IN PAID PLANS",
-    "excerpt": "Modern food chains have been optimised for profit and efficiency. Hackers have played havoc with that.",
+    "excerpt": "A single cyberattack of a third-party platform called Yotpo has compromised the customer data of thousands of companies globally.",
     "author": "Watoday",
     "category": {
       "name": "Cybersecurity",
@@ -29,26 +12,43 @@
       "icon": "🔒",
       "color": "#475569"
     },
-    "imageUrl": "/news-images/cybersecurity-why-the-chain-that-bills-itself-as-the-fresh-food--1.jpg",
-    "publishedDate": "2026-12-18 00:50:34",
-    "sourceUrl": "https://www.watoday.com.au/business/companies/why-the-chain-that-bills-itself-as-the-fresh-food-people-can-no-longer-guarantee-people-fresh-food-20261218-p61mjl.html"
+    "imageUrl": "/news-images/cybersecurity-plugin-hack-hits-ripcurl-bonds-and-kathmandu-spark-0.jpg",
+    "publishedDate": "2026-12-18 03:43:13",
+    "sourceUrl": "https://www.watoday.com.au/business/companies/plugin-hack-hits-ripcurl-bonds-and-kathmandu-sparking-identity-theft-fears-20261218-p61nj1.html"
   },
   {
-    "_id": "cybersecurity-why-the-chain-that-bills-itself-as-the-fresh-food--2",
-    "title": "Why the chain that bills itself as the ‘fresh food people’ can no longer guarantee people fresh food",
-    "slug": "why-the-chain-that-bills-itself-as-the-fresh-food-",
+    "_id": "cybersecurity-plugin-hack-hits-ripcurl-bonds-and-kathmandu-spark-1",
+    "title": "Plugin hack hits RipCurl, Bonds and Kathmandu, sparking identity theft fears",
+    "slug": "plugin-hack-hits-ripcurl-bonds-and-kathmandu-spark",
     "content": "ONLY AVAILABLE IN PAID PLANS",
-    "excerpt": "Modern food chains have been optimised for profit and efficiency. Hackers have played havoc with that.",
-    "author": "Smh",
+    "excerpt": "A single cyberattack of a third-party platform called Yotpo has compromised the customer data of thousands of companies globally.",
+    "author": "Brisbanetimes",
     "category": {
       "name": "Cybersecurity",
       "slug": "cybersecurity",
       "icon": "🔒",
       "color": "#475569"
     },
-    "imageUrl": "/news-images/cybersecurity-why-the-chain-that-bills-itself-as-the-fresh-food--2.jpg",
-    "publishedDate": "2026-12-18 00:50:34",
-    "sourceUrl": "https://www.smh.com.au/business/companies/why-the-chain-that-bills-itself-as-the-fresh-food-people-can-no-longer-guarantee-people-fresh-food-20261218-p61mjl.html"
+    "imageUrl": "/news-images/cybersecurity-plugin-hack-hits-ripcurl-bonds-and-kathmandu-spark-1.jpg",
+    "publishedDate": "2026-12-18 03:43:13",
+    "sourceUrl": "https://www.brisbanetimes.com.au/business/companies/plugin-hack-hits-ripcurl-bonds-and-kathmandu-sparking-identity-theft-fears-20261218-p61nj1.html"
+  },
+  {
+    "_id": "cybersecurity-plugin-hack-hits-ripcurl-bonds-and-kathmandu-spark-2",
+    "title": "Plugin hack hits RipCurl, Bonds and Kathmandu, sparking identity theft fears",
+    "slug": "plugin-hack-hits-ripcurl-bonds-and-kathmandu-spark",
+    "content": "ONLY AVAILABLE IN PAID PLANS",
+    "excerpt": "A single cyberattack of a third-party platform called Yotpo has compromised the customer data of thousands of companies globally.",
+    "author": "Theage",
+    "category": {
+      "name": "Cybersecurity",
+      "slug": "cybersecurity",
+      "icon": "🔒",
+      "color": "#475569"
+    },
+    "imageUrl": "/news-images/cybersecurity-plugin-hack-hits-ripcurl-bonds-and-kathmandu-spark-2.jpg",
+    "publishedDate": "2026-12-18 03:43:13",
+    "sourceUrl": "https://www.theage.com.au/business/companies/plugin-hack-hits-ripcurl-bonds-and-kathmandu-sparking-identity-theft-fears-20261218-p61nj1.html"
   },
   {
     "_id": "national-india-and-us-secure-landmark-bilateral-trade-agree-0",
